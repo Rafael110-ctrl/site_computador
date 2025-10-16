@@ -1,0 +1,18 @@
+body{
+    background: linear-gradient(to right, blue, white)
+}
+
+a{
+    text-decoration: none;
+    margin-right: 16px;
+font-size: 24px;
+    color: white;
+    text-align: center;
+    margin-right: 16px;
+}
+
+a:hover{
+    background-color: aliceblue;
+    padding: 4px 8px;
+    border-radius: 12px;
+}
